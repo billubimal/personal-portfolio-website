@@ -31,10 +31,10 @@ export function Navbar() {
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="focus-ring flex items-center rounded-lg" aria-label="AI Marketor Bimal home">
           <Image
-            src="/AI_marketor-removebg-preview.png"
+            src="/new%20logo%20background%20remover.png"
             alt="AI Marketor Bimal"
-            width={669}
-            height={373}
+            width={2000}
+            height={922}
             priority
             className="h-12 w-auto sm:h-14"
           />

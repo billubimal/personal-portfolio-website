@@ -26,10 +26,22 @@ export function ContactForm() {
 
   async function onSubmit(values: ContactInput) {
     setSuccess(false);
-    const response = await fetch("/api/contact", {
+    const response = await fetch("https://formsubmit.co/ajax/gowithbimal@gmail.com", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(values)
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify({
+        _subject: "New consultation request from AI Marketor Bimal website",
+        _template: "table",
+        name: values.fullName,
+        email: values.email,
+        phone: values.phone,
+        company: values.company || "Not provided",
+        service: values.service,
+        message: values.message
+      })
     });
     if (response.ok) {
       setSuccess(true);

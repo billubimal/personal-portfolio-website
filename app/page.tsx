@@ -19,7 +19,7 @@ export default function HomePage() {
             AI Marketing Master & Consultant
           </p>
           <h1 className="font-display text-5xl font-semibold tracking-normal text-white sm:text-6xl lg:text-7xl">
-            Grow Your Business with <span className="text-gradient">AI Marketing</span>
+            Grow Your Business 10X with <span className="text-gradient">AI Marketor BIMAL</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
             Helping businesses automate marketing, generate leads, and increase revenue using Artificial Intelligence.
